@@ -79,7 +79,7 @@ You might use an affordable spotting scope to judge the distance in between you 
 This is an excellent option for those photographers who take photos as their hobby. Using this device and a camera, you can take ideal as well as memorable photos. Nevertheless, long-range photography isn’t recommended for budget spotting scopes. 
 Bear these things in mind as you go out and shop for the spotting scope that fits your budget and might address your needs.
 
-## Reviews of the [Best Spotting Scope for the Money](https://github.com/amanda121287/spotting-scope/wiki/Which-Is-The-Best-Spotting-Scope-For-The-Money)
+## Reviews of the [Best Spotting Scope for the Money](https://github.com/vu0ngnv/spotting-scope/wiki/Which-Is-The-Best-Spotting-Scope-For-The-Money)
 
 Knowing that there are numbers of options, it might get hard to choose the right pick. Fortunately, you can be guided by the reviews below:
 
